@@ -1,0 +1,235 @@
+/* Медиа-запросы для адаптивности */
+
+/* Для экранов шириной до 1200px */
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .header-logo {
+    width: 256px;
+    height: 98px;
+  }
+
+  .nav-menu-item:not(:last-child) {
+    margin-right: 5px;
+  }
+
+  .nav-link {
+    font-size: 15px;
+  }
+}
+
+/* Для экранов шириной до 900px (планшеты и мобильные) */
+@media (max-width: 900px) {
+  .nav-menu {
+    position: fixed;
+    top: 128px;
+    left: -100%;
+    width: 380px;
+    height: 334px;
+    background-color: #fff;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    transition: left 0.5s ease-in-out;
+    z-index: 999;
+  }
+
+  .nav-link {
+    font-size: 20px;
+    color: #000;
+  }
+
+  .nav-menu-item:not(:last-child) {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .hero-content {
+    max-width: 600px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.3rem;
+  }
+
+  .about-text {
+    font-size: 1.3rem;
+  }
+
+  .about-content,
+  .contact-content,
+  .location-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certificates-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .footer-content {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    margin-bottom: 20px;
+  }
+
+  .social-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .footer-bottom {
+    margin-top: 20px;
+  }
+}
+
+/* Для экранов шириной до 480px (маленькие мобильные) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .cta-button {
+    font-size: 15px;
+  }
+
+  .about-image {
+    box-shadow: none;
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 2rem 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-card {
+    padding: 1.5rem;
+    box-shadow: none;
+  }
+
+  .faq-question {
+    font-size: 15px;
+  }
+
+  /* faq */
+  .faq-item {
+    box-shadow: none;
+  }
+
+  .faq-answer.expanded {
+    font-size: 15px;
+    max-height: 500px;
+    background-color: #e4e4e4;
+  }
+
+  /* diploms */
+  .certificate-card {
+    box-shadow: none;
+  }
+
+  .show-more-btn {
+    font-weight: 500;
+    font-size: 15px;
+    margin: 0;
+  }
+
+  /* map */
+  .map-container {
+    box-shadow: none;
+  }
+
+  /* contacts */
+  .contact-form {
+    padding: 1rem;
+    box-shadow: none;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 15px;
+    color: #000;
+  }
+
+  .submit-btn {
+    font-weight: 500;
+    font-size: 15px;
+  }
+
+
+  /* footer */
+
+  .footer-section h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #2A8D9C;
+  }
+
+  .footer-section p {
+    font-size: 15px;
+  }
+
+  .footer-section {
+    margin-bottom: 15px;
+  }
+
+  .footer-content {
+    gap: 0;
+  }
+
+  .footer-bottom p {
+    margin: 0;
+    font-size: 15px;
+    color: #fff;
+  }
+
+
+  /* afects */
+  .nav-link:hover {
+    color: #000;
+  }
+}

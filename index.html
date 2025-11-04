@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Физическая терапия - Устранение боли и массаж | TherapyPro</title>
+  <meta name="description"
+    content="Профессиональные услуги физической терапии, мануальной терапии, массажа и иглоукалывания в Минске, Беларусь. Запишитесь сегодня." />
+  <meta name="keywords"
+    content="физическая терапия, мануальная терапия, массаж, иглоукалывание, устранение боли, Минск" />
+  <meta name="author" content="TherapyPro" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Физическая терапия - Устранение боли и массаж | TherapyPro" />
+  <meta property="og:description" content="Профессиональные услуги физической терапии в Минске" />
+  <meta property="og:type" content="website" />
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "TherapyPro",
+        "description": "Профессиональные услуги физической терапии",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "пр-т. Победителей 141",
+          "addressLocality": "Минск",
+          "addressCountry": "BY",
+          "postalCode": ""
+        },
+        "telephone": "+375 29 123-45-67",
+        "email": "info@therapypro.by"
+      }
+    </script>
+  <!-- Подключение CSS -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/media.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Секция заголовка (header) -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#home" class="logo" id="site-title">
+        <img class="header-logo" src="img/logo.svg" alt="logos">
+      </a>
+      <nav class="nav-container" role="navigation" aria-label="Основная навигация">
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-menu-item"><a href="#home" class="nav-link">Главная</a></li>
+          <li class="nav-menu-item"><a href="#about" class="nav-link">Обо мне</a></li>
+          <li class="nav-menu-item"><a href="#services" class="nav-link">Услуги</a></li>
+          <li class="nav-menu-item"><a href="#faq" class="nav-link">Вопросы</a></li>
+          <li class="nav-menu-item"><a href="#certificates" class="nav-link">Дипломы</a></li>
+          <li class="nav-menu-item"><a href="#location" class="nav-link">Адрес</a></li>
+          <li class="nav-menu-item"><a href="#contact" class="nav-link">Контакты</a></li>
+        </ul>
+        <button class="burger" id="burger" aria-expanded="false" aria-label="Открыть меню навигации">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент (main) -->
+  <main role="main">
+    <!-- Секция героя (hero) -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content fade-in">
+          <h1 id="hero-title">Устраните боль, восстановите баланс</h1>
+          <p id="hero-subtitle">
+            Экспертная мануальная терапия и иглоукалывание в Минске
+          </p>
+          <a href="#contact" class="cta-button" id="cta-button">Записаться на приём</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция "Обо мне" (about) -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in" id="about-title">Обо мне</h2>
+        <div class="about-content fade-in">
+          <div class="about-image" aria-label="Изображение терапевта" role="img">
+            👨‍⚕️
+          </div>
+          <div class="about-text">
+            <p id="about-text">
+              Я – посвящённый терапевт с многолетним опытом в области
+              физической реабилитации и мануальной терапии. Моя миссия –
+              помочь каждому пациенту восстановить здоровье и качество жизни
+              через персонализированные техники лечения. Использую современные
+              методы диагностики и лечения, включая мануальную терапию,
+              различные виды массажа и иглоукалывание сухими иглами.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция услуг (services) -->
+    <section id="services" class="section" style="background: #EEEEEE">
+      <div class="container">
+        <h2 class="section-title fade-in">Услуги</h2>
+        <div class="services-grid" id="services-grid">
+          <!-- Услуги загружаются через JS -->
+        </div>
+        <button class="show-more-btn" id="show-more-services">
+          Показать ещё услуги
+        </button>
+      </div>
+    </section>
+
+    <!-- Секция FAQ (faq) -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Часто задаваемые вопросы</h2>
+        <div class="faq-container fade-in">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Что такое мануальная терапия?
+              <span class="faq-icon" aria-hidden="true">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Мануальная терапия – это метод лечения, использующий
+                специальные техники воздействия руками на мышцы, суставы и
+                позвоночник для восстановления нормальной подвижности и
+                устранения боли.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Безопасно ли иглоукалывание сухими иглами?
+              <span class="faq-icon" aria-hidden="true">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Да, при выполнении квалифицированным специалистом
+                иглоукалывание сухими иглами абсолютно безопасно. Используются
+                стерильные одноразовые иглы, процедура проводится с
+                соблюдением всех санитарных норм.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Сколько длится сеанс терапии?
+              <span class="faq-icon" aria-hidden="true">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Продолжительность сеанса зависит от выбранной процедуры: от 30
+                минут для иглоукалывания до 1.5 часов для комплексных
+                программ. Точное время обсуждается индивидуально.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Есть ли противопоказания к лечению?
+              <span class="faq-icon" aria-hidden="true">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Некоторые противопоказания существуют. Перед началом лечения
+                проводится консультация и сбор анамнеза для определения
+                подходящих методов терапии именно для вас.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Как записаться на приём?
+              <span class="faq-icon" aria-hidden="true">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Записаться можно по телефону, через форму на сайте или в
+                социальных сетях. Мы подберём удобное для вас время и ответим
+                на все вопросы.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция дипломов (certificates) -->
+    <section id="certificates" class="section" style="background: #EEEEEE">
+      <div class="container">
+        <h2 class="section-title fade-in">Дипломы и сертификаты</h2>
+        <div class="certificates-grid" id="certificates-grid">
+          <!-- Дипломы загружаются через JS -->
+        </div>
+        <button class="show-more-btn" id="show-more-certificates">
+          Показать ещё сертификаты
+        </button>
+      </div>
+    </section>
+
+    <!-- Секция адреса (location) -->
+    <section id="location" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Наш адрес</h2>
+        <div class="location-content fade-in">
+          <div class="map-container">
+            <!-- Рабочая карта Яндекс.Карты (адаптивный iframe) -->
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?um=constructor%3Af54e0010d4b693f77536ec27e205640e3ba1ce822d29ff3d8c82de4e14aea562&amp;source=constructor"
+              width="100%" height="400" frameborder="0"></iframe>
+          </div>
+          <div class="location-info">
+            <h3>Адреc</h3>
+            <p><strong>пр-т. Победителей 141</strong><br />Минск, Беларусь</p>
+            <h3>Часы работы!</h3>
+            <p>
+              Понедельник - Пятница: 9:00 - 20:00<br />Суббота: 10:00 -
+              16:00<br />Воскресенье: по записи
+            </p>
+            <h3>Как добраться?</h3>
+            <p>
+              Удобное расположение в центре города, рядом с метро. Есть
+              парковка для автомобилей.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Секция контактов (contact) -->
+    <section id="contact" class="section" style="background: #EEEEEE">
+      <div class="container">
+        <h2 class="section-title fade-in">Форма обратной связи</h2>
+        <div class="contact-content fade-in">
+          <form class="contact-form" id="contact-form" aria-label="Форма обратной связи">
+            <div class="form-group">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" name="name" required aria-required="true" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required aria-required="true" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="message">Сообщение *</label>
+              <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              Отправить сообщение
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Контакты</h3>
+          <p>
+            <i class="fas fa-envelope footer-icon" aria-hidden="true"></i>
+            <a href="mailto:info@therapypro.by">info@therapypro.by</a>
+          </p>
+          <p>
+            <i class="fas fa-phone footer-icon" aria-hidden="true"></i>
+            <a href="tel:+375291234567">+375 29 123-45-67</a>
+          </p>
+          <p>
+            <i class="fas fa-map-marker-alt footer-icon" aria-hidden="true"></i> пр-т. Победителей 141, Минск
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Социальные сети</h3>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            <a href="#" class="social-link" aria-label="Viber"><i class="fab fa-viber"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Информация</h3>
+          <p><a href="#privacy">Политика конфиденциальности</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 TherapyPro. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Уведомление (notification) -->
+  <!-- <div class="notification" id="notification" role="alert" aria-live="polite">
+    Сообщение отправлено успешно!
+  </div> -->
+
+  <!-- Подключение JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
